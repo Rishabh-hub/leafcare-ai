@@ -1,0 +1,5 @@
+# Phase 3 ML runtime dependencies (install when integrating pretrained Plant Autopsy models)
+# torch>=2.4.0
+# torchvision>=0.19.0
+# pillow>=10.4.0
+# numpy>=1.26.0
