@@ -69,7 +69,7 @@ export function MlStatusBadge() {
           : `${payload?.service ?? "ML Service"} v${payload?.version ?? "0.1.0"}`
       }
       className={cn(
-        "inline-flex items-center gap-2 rounded-full border px-3 py-1 text-xs font-medium",
+        "inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1 text-xs font-medium sm:gap-2 sm:px-3",
         state === "online" &&
           "border-emerald-900/15 bg-emerald-50/90 text-emerald-950",
         state === "offline" &&
@@ -86,7 +86,22 @@ export function MlStatusBadge() {
         errorColor="#b45309"
         color="#10291a"
       />
-      <span>{text}</span>
+      {state === "online" ? (
+        <span>
+          <span className="sm:hidden">ML: Online</span>
+          <span className="hidden sm:inline">{text}</span>
+        </span>
+      ) : state === "offline" ? (
+        <span>
+          <span className="sm:hidden">ML: Offline</span>
+          <span className="hidden sm:inline">{text}</span>
+        </span>
+      ) : (
+        <span>
+          <span className="sm:hidden">ML: Checking</span>
+          <span className="hidden sm:inline">{text}</span>
+        </span>
+      )}
     </div>
   );
 }

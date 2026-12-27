@@ -110,7 +110,7 @@ function TiltEngineCard({ engine }: { engine: EngineSpec }) {
 
       {/* Bottom content */}
       <div className="relative z-10 space-y-2">
-        <span className="inline-block rounded bg-[#f6f7f4]/15 px-2 py-0.5 font-mono text-[10px] uppercase tracking-[0.14em] text-[#c6f35c] backdrop-blur-xs">
+        <span className="inline-block rounded border border-[#c6f35c]/30 bg-[#10291a]/80 px-2 py-0.5 font-mono text-[10px] uppercase tracking-[0.14em] text-[#c6f35c] backdrop-blur-xs">
           Scheduled · {engine.phase}
         </span>
         <h3 className="text-[22px] font-medium leading-[1.08] tracking-[-0.03em] text-[#f6f7f4]">

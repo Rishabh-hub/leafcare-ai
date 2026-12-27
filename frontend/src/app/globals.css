@@ -86,6 +86,7 @@ body {
 .lime-chip {
   display: inline-flex;
   align-items: center;
+  white-space: nowrap;
   height: 22px;
   padding: 0 9px;
   border-radius: 3px;
